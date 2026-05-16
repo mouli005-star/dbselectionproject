@@ -1,0 +1,13 @@
+{
+  "name": "pulse-db-support",
+  "version": "1.0.0",
+  "description": "DB schema and simple users service for Pulse",
+  "main": "services/usersService.js",
+  "scripts": {
+    "test-connection": "node -e \"require('./services/usersService').getUserByEmail('test@example.com').then(c=>console.log('ok')).catch(e=>{console.error(e);process.exit(1)})\""
+  },
+  "dependencies": {
+    "pg": "^8.10.0",
+    "bcryptjs": "^2.4.3"
+  }
+}
